@@ -31,14 +31,15 @@ const About = () => {
             <br></br>
             👽 It is I, Alien Toronto, Tarot Reader who annoys the stars! <br></br>
           </p>
+      
           <p>
-          🔮 If you've never had a Tarot Reading before, relax, you can still say that after we're done here! Alien Tarot is about abducting you into your own best timeline through sci-fi comedy, pop lyrics and expert timing.
+          🛸 Offering Alien Tarot Readings, Illustration and Custom Decor for GTA and surrounding area
            
 
 
             <br></br>
-            <br></br>
-            🛸 <Reveal /> to Book an alien abduction today!
+        
+            🛸 Make first contact and <Reveal /> 
       
           </p>
 
