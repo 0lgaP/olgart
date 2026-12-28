@@ -24,11 +24,11 @@
   background-color: blue;
 }
 
-.service:hover {
+/* .service:hover {
   background: transparent;
   border-color: var(--color-primary-variant);
   cursor: default;
-}
+} */
 
 .service__head {
   background: var(--color-primary);

@@ -67,30 +67,31 @@ export const DX = {
 }
 
 export const MFTU = {
-  employer: 'Message from the Universe',
-  title: 'one card' ,
+  employer: 'Alien Tarot Reader',
+  title: 'Performance Art about YOU' ,
   bullets: [
-    "Miss Universe is calling you about your best timeline, will you receive her message after the tone?",
-    "Simple, quick, and sure to start a conversation!",
-    "Bring a friend, nothing embarrassing or personal here, just a reminder why you make the cosmos happy.",
+    "If you've never had a Tarot Reading before, relax, you can still say that after we're done here! Alien Tarot is about abducting you into your own best timeline through sci-fi comedy, pop lyrics and expert timing",
+    "Your event is unique, and my readings reflect the vibe you are trying to set. Mysterious, hilarious, and energetic, let’s give you and your humans a sparkly memory and a conversation starter!",
+    
   ]
 }
 export const Probing = {
-  employer: 'Best Timeline Insurance Policy',
-  title: 'three cards',
+  employer: 'Illustration',
+  title: 'From your dreams into this reality',
   bullets: [
-    "Tell me what you want, what you Really Really want, and we’ll figure out how to get you there Guaranteed!",
-    "Spicy, honest, bold flavours perfect for tasty sit-down snack!",
-    "Bring a friend at your own discretion. More verbose than a quick message and you will get homework.",
+    "Skip the bad vibes and ask me to visualise it for you. My custom work has a fast turnaround and the option to bring it into the physical dimension through prints and inhouse printed apparel.",
+    "Digital files ready as quickly as 2 days, and physical goods within 12 days. All apparel has full versatility with sleeve-printing, large images, and the ability to upcycle existing clothing as the canvas. ",
+    "From Design to final product, let’s manifest your idea through artist powered art and sustainability.",
   ]
 }
-export const Private = {
-  employer: 'LOL (Love Of ur Life)',
-  title: 'seven cards',
+export const CustomDecor = {
+  employer: 'Custom Dec💚r ',
+  title: 'Details and Frills',
   bullets: [
-    "7 card spread helping you find your love",
-    "Heavy, full bodied, crying allowed",
-    "No friends, bring your honest heart",
+    "Surprise your guests with handcrafted delights! This is not a future or a fortune, it's a Message from the Universe meant to spark conversation and encourage emotional connection. ",
+
+    "Available in sets of 11 as “Alien in a Bottle”, or a “UFOrnament”, each holds a unique message for your guests, and can be customised to fit with a color scheme or your theme.",
+    "For big visual impact I offer hand painted banners/tents, props and tailored fabric accessories including table cloths and fabric banners",
   ]
 }
 export const Book = {
