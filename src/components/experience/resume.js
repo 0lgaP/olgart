@@ -41,3 +41,7 @@ export const AlienBusker = [
   "5 minute alien tarot reading with audience member",
   "5 minute alien dance routine with tutorial for crab walking"
 ]
+
+export const AlienTarotReader = [
+  
+]

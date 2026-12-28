@@ -9,7 +9,7 @@ const Services = () => {
     <section id="workexperience">
       <br></br>
       <br></br>
-      <h2>Alien Services</h2>
+      <h2>Cosmic Services</h2>
 
       <div className="container services__container">
         <ServicesList role={MFTU} />

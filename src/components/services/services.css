@@ -24,6 +24,18 @@
   background-color: blue;
 }
 
+.service__expand-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+margin-left: auto;
+  font-family: "Poppins", sans-serif;
+  background-color: transparent;
+  color: var(--color-white);
+  line-height: 1.7;
+
+  /* Keep your existing styles */
+}
 /* .service:hover {
   background: transparent;
   border-color: var(--color-primary-variant);

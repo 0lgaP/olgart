@@ -1,44 +1,44 @@
+/* ================================
+   EXPERIENCE CONTAINER
+================================ */
+
 .experience__container {
-  display: grid;
+  /* display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+  gap: 2rem; */
   margin-bottom: 2rem;
-
-}
-.experience__tagline {
-  display:block;
-  background: var(--color-bg-variant);
-  max-width: 100%;
-  gap:1rem;
-}
-
-.aliens {
-  display: grid;
-grid-auto-flow: column;
 }
 
 .experience__container > div {
   background: var(--color-bg-variant);
   padding: 2.4rem 5rem;
-  border-radius: 2rem;
   border: 1px solid transparent;
+  border-radius: 2rem;
   transition: var(--transition);
-  gap:1rem;
-}
-
-.experience__container > div:hover {
-  background: transparent;
-  border-color: var(--color-primary-variant);
-  cursor: default;
 }
 
 .experience__container > div h3 {
   text-align: center;
   margin-bottom: 2rem;
   color: var(--color-primary);
-
 }
 
+
+/* ================================
+   EXPERIENCE TAGLINE
+================================ */
+
+.experience__tagline {
+  display: block;
+  max-width: 100%;
+  background: var(--color-bg-variant);
+  gap: 1rem;
+}
+
+
+/* ================================
+   EXPERIENCE DETAILS
+================================ */
 
 .experience__details {
   display: -webkit-inline-box;
@@ -46,57 +46,99 @@ grid-auto-flow: column;
   padding-bottom: 10px;
 }
 
+.experience__details-icon,
+.experience__details-icon-art {
+  color: var(--color-primary);
+}
+
 .experience__details-icon {
   margin-top: 6px;
-  color: var(--color-primary);
 }
 
 .experience__details-icon-art {
   margin-top: 4px;
-  color: var(--color-primary);
 }
 
-/* ---------------- Media Queries (Med Devices) ---------------- */
+
+/* ================================
+   EXPERIENCE CONTENT
+================================ */
+
+.aliens {
+  display: grid;
+  grid-auto-flow: column;
+}
+
+
+/* ================================
+   SERVICE TABLE
+================================ */
+
+.service__table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+/* Service column */
+.service__table th:first-child,
+.service__table td:first-child {
+  width: 66.67%;
+  text-align: left;
+}
+
+/* Estimate column */
+.service__table th:last-child,
+.service__table td:last-child {
+  width: 33.33%;
+  text-align: right;
+}
+
+
+/* ================================
+   MEDIUM DEVICES
+================================ */
+
 @media screen and (max-width: 1024px) {
+
   .experience__container {
-display:flex;
-flex-direction: column;
-gap:2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
   }
 
   .container.experience__container > div {
-
-
-padding: 25px;
+    padding: 25px;
   }
-  .experience__details{
+
+  .experience__details {
     padding-right: 35px;
   }
 
   .experience__content {
     padding: 0;
   }
+
 }
 
-/* ---------------- Media Queries (Small Devices) ---------------- */
+
+/* ================================
+   SMALL DEVICES
+================================ */
+
 @media screen and (max-width: 600px) {
 
   .experience__container {
-    width: 100%;
-    gap: 1rem;
     display: flex;
     flex-direction: column;
- font-size: small;
-
-
+    width: 100%;
+    gap: 1rem;
+    font-size: small;
   }
-
-
 
   .experience__content {
     display: grid;
     grid-template-columns: 1fr;
-
   }
 
 }
