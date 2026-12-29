@@ -1,10 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.a3e65850.css",
-    "main.js": "/static/js/main.697b577c.js",
+    "main.css": "/static/css/main.30b511ec.css",
+    "main.js": "/static/js/main.50925565.js",
     "static/media/Bodyshot phone.png": "/static/media/Bodyshot phone.6f82f9595162a3de8fc8.png",
     "static/media/Magician.png": "/static/media/Magician.898b85f9c310153b4f66.png",
-    "static/media/Blur _ leg up.png": "/static/media/Blur _ leg up.26c5ac5669aebb1d44ef.png",
     "static/media/Folded.png": "/static/media/Folded.956f0fcb65d47e1aa367.png",
     "static/media/Taco.png": "/static/media/Taco.7426499578e3d86c6bf9.png",
     "static/media/Cheekhold.png": "/static/media/Cheekhold.7e64cc32cb2460b1dab5.png",
@@ -15,11 +14,11 @@
     "static/media/Atmiddle.png": "/static/media/Atmiddle.1d1e4f828454af417a08.png",
     "static/media/backdrop.png": "/static/media/backdrop.d932eef4f0dd4a071c3d.png",
     "index.html": "/index.html",
-    "main.a3e65850.css.map": "/static/css/main.a3e65850.css.map",
-    "main.697b577c.js.map": "/static/js/main.697b577c.js.map"
+    "main.30b511ec.css.map": "/static/css/main.30b511ec.css.map",
+    "main.50925565.js.map": "/static/js/main.50925565.js.map"
   },
   "entrypoints": [
-    "static/css/main.a3e65850.css",
-    "static/js/main.697b577c.js"
+    "static/css/main.30b511ec.css",
+    "static/js/main.50925565.js"
   ]
 }
