@@ -1,9 +1,10 @@
 import React from "react";
+import "./experience.css";
 
 export const Performance = ({ title, items }) => {
   return (
-    <div>
-      <h3>{title}</h3>
+    <div >
+      <h3 style={{ textAlign:"left", marginBottom:0}} tabIndex={0} >{title}</h3>
 
       <table className="service__table">
         <colgroup>
@@ -13,8 +14,8 @@ export const Performance = ({ title, items }) => {
 
         <thead>
           <tr>
-            <th>Service</th>
-            <th>Estimate</th>
+            <th style={{visibility: "hidden"}} scope="col">Service</th>
+            <th style={{visibility: "hidden"}} scope="col">Estimate</th>
           </tr>
         </thead>
 

@@ -1,12 +1,10 @@
 import React from "react";
 import "./experience.css";
-import { FullDevExperience } from "./experiance.tsx";
-import { DevSkills, SoftSkills, ArtSkills, AlienBirthday, AlienBusker, AlienTorontoParty } from "./resume";
+
 import Thumb from "../../assets/Taco.png"
 import Cheek from '../../assets/Cheekhold.png'
 import Leg from '../../assets/Folded.png'
-import MissALien from '../../assets/Blur _ leg up.png'
-import { Performance } from "./ExperianceList.jsx";
+import { Performance } from "./Performance.jsx";
 
 const ExperienceBlock = () => {
   const items = [
@@ -18,7 +16,8 @@ const ExperienceBlock = () => {
   const illustration = [
     { service: "2 day b&w digital illustration ", estimate: 22.22 },
     { service: "4 day full colour digital Illustration of several humans, pets and others", estimate: 77.77 },
-    { service: "Screenprinting Apparel per item", estimate: 5.55 },
+    {  service: "Screenprinting Apparel per item", estimate: 5.55} ,
+     { service: "Screenprinting transfer for every print run", estimate: 40.00 },
   ];
   const PartyFavors = [
     { service: "Alien in a bottle Set of 11", estimate: 22.22 },
@@ -36,68 +35,28 @@ const ExperienceBlock = () => {
     <section >
       <br></br>
       <br></br>
-      <h2>The Terrible Price List </h2>
       <div className="aliens">
         <img src={Thumb} />
         <img src={Cheek} />
         <img src={Leg} />
+  
       </div>
+      <h2>The Terrible Price List </h2>
 
 
       <article className="container experience__container">
-
-          <div>
-
-            <h3>Performance</h3>
-
-     
-          <table className="service__table">
-          <colgroup>
-    <col style={{ width: "66.67%" }} />
-    <col style={{ width: "33.33%" }} />
-  </colgroup>
-            <thead>
-              <tr>
-                <th>Service</th>
-                <th>Estimate</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              {items.map((item, index) => (
-                <tr key={index}>
-                  <td>{item.service}</td>
-                  <td>${item.estimate.toFixed(2)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div>
+          <h3 style={{ marginLeft: "auto", marginBottom: "0", width: "fit-content" }} >🛸 All deliveries within the GTA are Complimentary</h3>
+        <br></br>
+        <h4 style={{ marginLeft: "auto", marginBottom: "20px", marginTop: "-30px", width: "fit-content" }} ><a href="mailto:alientorontoart@gmail.com">💌 Please use email to book or get a sameday service quote</a></h4>
+<Performance title="Performance" items={items}/>
 <br></br>
-          <h3>Illustration</h3>
-
-     
-<table className="service__table">
-<colgroup>
-<col style={{ width: "66.67%" }} />
-<col style={{ width: "33.33%" }} />
-</colgroup>
-  <thead>
-    <tr>
-      <th>Service</th>
-      <th>Estimate</th>
-    </tr>
-  </thead>
-
-  <tbody>
-    {illustration.map((item, index) => (
-      <tr key={index}>
-        <td>{item.service}</td>
-        <td>${item.estimate.toFixed(2)}</td>
-      </tr>
-    ))}
-  </tbody>
-</table>
-</div>
+<Performance title="Party Favors" items={PartyFavors}/>
+<br></br>
+<Performance title="Illustration" items={illustration}/>
+<br></br>
+<Performance title="Custom Decor" items={CustomDecor}/>
+        </div>
      
       </article>
 
